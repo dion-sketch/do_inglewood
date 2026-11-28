@@ -1,0 +1,10 @@
+# Do Inglewood — Netlify config
+# Static site: index.html lives at the repo root, no build step needed.
+[build]
+  publish = "."
+
+# Serve index.html for the root; it's a single-page app.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
